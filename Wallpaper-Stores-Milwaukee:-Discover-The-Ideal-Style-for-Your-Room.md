@@ -2,7 +2,7 @@ _**If you want to make your home or business look new again, look around at wall
 
 _**Wallpaper can totally change the look of a room if you get help from a professional and use high-quality materials and beautiful designs.**_
 
-![alt](https://www.livejournal.com/away?to=https%3A%2F%2Fwww.bellatiledelafield.com%2F)
+![thumbs-wallpaper-9](https://github.com/user-attachments/assets/2a9bb012-453f-4037-8b2f-ea7d0f80cffc)
 
 When it comes to quickly changing the look of a room, wallpaper is one of the best choices.  Anyone can find wallpaper they like in Milwaukee. There are a lot of shops that sell it. You can find floors with soft textures, walls that make a statement, or prints that will never go out of style. There are a lot of wallpaper places in Milwaukee where you can find a wide range of styles, materials, and ways to make your wallpaper special.
 
@@ -18,7 +18,7 @@ Wallpaper is very popular again in home decor, and for good reason:
 
 * Quick Changes to a Room: Putting up wallpaper is an easy way to make a room look completely different without having to redo it.
 
-![alt](https://www.livejournal.com/away?to=https%3A%2F%2Fwww.bellatiledelafield.com%2F)
+![thumbs-wallpaper-10](https://github.com/user-attachments/assets/8d1f4b35-700a-4d5d-b42a-91009b081f6d)
 
 **Finding The Best Wallpaper Shops in Milwaukee**
 
