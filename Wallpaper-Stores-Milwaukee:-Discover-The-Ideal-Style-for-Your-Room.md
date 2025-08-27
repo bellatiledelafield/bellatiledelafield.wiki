@@ -38,7 +38,7 @@ There are both small specialty shops and bigger stores, and each has its own ben
 
 **Custom Wallpaper Options**
 
-**There are some _**[Wallpaper Stores Milwaukee](https://www.bellatiledelafield.com/)**_ locals adore that provide custom printing options. This enables you to:**
+**There are some **[Wallpaper Stores Milwaukee](https://www.bellatiledelafield.com/)** locals adore that provide custom printing options. This enables you to:**
 
 * You are able to create a one-of-a-kind wall covering by putting up your own picture or art.
 
