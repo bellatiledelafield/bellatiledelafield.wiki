@@ -2,6 +2,7 @@ _**Custom backsplash designs are a simple yet smart way to give kitchens both ch
 
 <img width="800" height="586" alt="stone-impressions-wallpaper-3-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/3fafd47b-e097-43d9-aa4f-252f22baa672" />
 
+
 When you enter a kitchen, it is not consistently the fridge or the frames that capture your eye first. Many times, it is the wall behind the stove or sink. That simple wall holds more power than we realise. The colours, the shine, or the pattern can quietly set the mood of the whole room. That is why more and more people look at _**[Custom Backsplash Tiles](https://www.bellatiledelafield.com/tile/)**_ as a small but powerful way to upgrade their home.
 
 **A Small Change, A Big Effect**
